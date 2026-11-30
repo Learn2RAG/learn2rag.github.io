@@ -1,7 +1,14 @@
 version: '3.3'
 services:
   jekyll:
-    command: ["jekyll", "serve", "--drafts", "--incremental", "--watch"]
+    command:
+      - "jekyll"
+      - "serve"
+      - "--host"
+      - "0.0.0.0"
+      - "--drafts"
+      - "--incremental"
+      - "--watch"
     image: jekyll/jekyll:pages
     ports:
       - "4000:4000"
