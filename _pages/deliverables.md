@@ -15,12 +15,12 @@ Als öffentlich gefördertes Forschungsprojekt werden die über die Projektlaufz
 | E3.1 | [Implementierung einer RAG Pipeline für die Basisversion](/assets/files/E3.1.pdf) |
 | E4.1 | [Implementierung der Basisversion](/assets/files/E4.1.pdf) |
 | E7.1 | [Projektbericht Jahr 1](/assets/files/E7.1.pdf) |
-| E1.3 | Anforderungen an den finalen Plattformprototypen |
+| E1.3 | [Anforderungen an den finalen Plattformprototypen](/assets/files/E1.3.pdf) |
 | E2.2 | [Einbindung von Schnittstellen für die erste Plattformversion](/assets/files/E2.2.pdf) |
 | E3.2 | [Implementierung eines Lernalgorithmus einer RAG Pipeline für die erste Plattformversion](/assets/files/E3.2.pdf) |
 | E4.2 | [Erster Prototyp der Plattform](/assets/files/E4.2.pdf) |
 | E5.1 | [Evaluation der Basisversion in Anwendungsfällen](/assets/files/E5.1.pdf) |
-| E6.3 | Bericht zur Öffentlichkeitsarbeit |
+| E6.3 | [Bericht zur Öffentlichkeitsarbeit](/assets/files/E6.3.pdf) |
 | E7.2 | Projektbericht Jahr 2 |
 | E2.3 | Einbindung von Schnittstellen für die finale Plattformversion |
 | E3.3 | Implementierung eines Lernalgorithmus einer RAG Pipeline für die finale Plattformversion |
